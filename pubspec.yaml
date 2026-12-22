@@ -1,0 +1,39 @@
+name: projet_tp_flutter
+description: "FrigoZéro - suivi des dates de péremption (projet TP Flutter)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0   # garde la ligne « sdk » de ton propre fichier si elle est différente
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- Gestion de l'état ---
+  provider: ^6.1.2
+  # --- API (requêtes HTTP) ---
+  http: ^1.2.2
+  # --- Persistance locale ---
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  shared_preferences: ^2.3.3
+  # --- Fonctionnalités natives ---
+  mobile_scanner: ^6.0.2               # caméra / lecture des codes-barres
+  image_picker: ^1.1.2                 # galerie
+  flutter_local_notifications: ^17.2.4 # notifications
+  timezone: ^0.9.4                     # dates des notifications programmées
+  share_plus: ^10.1.4                  # partager une annonce (WhatsApp, SMS…)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Images des produits de démonstration
+  assets:
+    - assets/images/
